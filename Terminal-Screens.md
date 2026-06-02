@@ -1,33 +1,38 @@
-# Drone System
+# Terminal Screens
 
-The drone is used to gather materials from outside the ship.
+Terminal screens are the main way the player interacts with ship systems.
 
-## Current Features
+The ship uses physical 3D terminals placed around the interior. Each terminal has a small in-world preview display and can be interacted with to open a larger 2D menu.
 
-- Material collection
-- Mining mode selection
-- Battery management
-- Drone damage
-- Individual part condition
-- Repair system
+## Current Terminal Types
 
-## Drone Parts
-
-| Part | Purpose |
+| Terminal | Purpose |
 |---|---|
-| Jaws | Mining / collection |
-| Cargo | Material carrying |
-| Chassis | Structural condition |
-| Thrusters | Movement / travel |
+| Helm | Navigation, drone control, and escape progression |
+| Shop / Fabricator | Material bank, crafting, and resource conversion |
+| Systems | Ship power, oxygen, fuel, and system status |
+| Solar | Solar array and ship battery status |
+| Repair Bay | Drone part condition and repair status |
 
-## Design Notes
+## Hybrid Terminal System
 
-The drone should eventually feel like a risky expedition tool rather than a passive resource generator.
+The project uses a hybrid terminal design:
 
-Possible future improvements:
+1. The physical terminal shows a small live preview.
+2. The player presses interact.
+3. A full UI panel opens.
+4. Player movement is paused while using the terminal.
+5. Closing the panel returns control to the player.
 
-- Mining zones
-- Risk/reward drone trips
-- Drone travel time
-- More meaningful part damage effects
-- Manual recall
+## Terminal Preview System
+
+Each terminal preview can show live ship data.
+
+Examples:
+
+```text
+SHIP SYSTEMS
+PWR: ON  OXY: ON
+O2: 92%
+FUEL: 64%
+[E] OPEN
