@@ -26,3 +26,7 @@ To survive, the player must manage ship systems, gather materials using a mining
 ## Main Goal
 
 Produce enough thruster fuel to travel to a local station.
+
+## Side Note
+The game is fully playable with an ending (albeit lacklustre)
+There is a start and a finish, but getting to the end isn't very fun.
