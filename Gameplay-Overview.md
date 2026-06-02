@@ -19,7 +19,7 @@ To survive, the player must manage ship systems, gather materials using a mining
 | Need | Managed By |
 |---|---|
 | Hunger | Crafting food from Satonium |
-| Fatigue | Sleeping or drinking coffee |
+| Fatigue | Sleeping or crafting coffee |
 | Oxygen | Keeping the oxygen generator running |
 | Power | Maintaining generator fuel and ship battery |
 
